@@ -1,0 +1,798 @@
+{
+ "kospi_close.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y014/M/1070000",
+  "rows": 273,
+  "item": "KOSPI_종가",
+  "unit": "1980.01.04=100 "
+ },
+ "kospi_mcap.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y014/M/1040000",
+  "rows": 261,
+  "item": "KOSPI_시가총액",
+  "unit": "천원",
+  "agency": "한국은행 ECOS (작성 한국거래소)",
+  "period": "2005-01~2026-09",
+  "sha256": "214a3aa858898664212ca8c3d4c993f66fcc59ea4eb7f7186e517b608e9b735c",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha"
+ },
+ "kospi_per.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y014/M/1110000",
+  "rows": 273,
+  "item": "KOSPI_주가이익비율 3)",
+  "unit": "배 ",
+  "agency": "한국은행 ECOS (작성 한국거래소)",
+  "period": "2004-01~2026-09",
+  "sha256": "cf4c0283c8f205a9dcf2f595557a9fc56df86501975a3c1c502f7ff45ae011f3",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha"
+ },
+ "kospi_divy.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y014/M/1100000",
+  "rows": 273,
+  "item": "KOSPI_배당수익률 2)",
+  "unit": "%",
+  "agency": "한국은행 ECOS (작성 한국거래소)",
+  "period": "2004-01~2026-09",
+  "sha256": "0edbb5506b8e2c5c30fe4d913fda27eb5c4dbd4eaf3d6ed6cccfa49e6d711707",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha"
+ },
+ "kospi_turnover.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y014/M/1090000",
+  "rows": 261,
+  "item": "KOSPI_상장주식 회전율 1)",
+  "unit": "%"
+ },
+ "kospi_tv_daily.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y014/M/1060200",
+  "rows": 261,
+  "item": "KOSPI_거래대금 일평균",
+  "unit": "천원",
+  "agency": "한국은행 ECOS (작성 한국거래소)",
+  "period": "2005-01~2026-09",
+  "sha256": "113b1726464d26df885f960fe90d17d49ef02264210eb0525858d91d47ece1e8",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha"
+ },
+ "kospi_firms.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y014/M/1010000",
+  "rows": 261,
+  "item": "KOSPI_회사수",
+  "unit": "사"
+ },
+ "kospi_daily.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 802Y001/D/0001000",
+  "rows": 6621,
+  "item": "KOSPI지수",
+  "unit": "1980.01.04=100 ",
+  "sha256": "093c651bdfa888d47fc456fe8eb38a98974b37949c6cc29cfcacc4fd73b15a32",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha",
+  "sha_added_by": "일 「노트북 처음부터 실행」(새 노트북이 읽는 파일, 정한것 「이렇게 가정함」)"
+ },
+ "ktb10y.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 721Y001/M/5050000",
+  "rows": 273,
+  "item": "국고채(10년)",
+  "unit": "연%"
+ },
+ "net_inst.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y055/M/S22CA/VA",
+  "rows": 273,
+  "item": "기관투자자(순매수)",
+  "unit": "백만원",
+  "agency": "한국은행 ECOS",
+  "period": "2004-01~2026-09",
+  "sha256": "118a82b70e2a444690d4660536e3d3263fd8d2283fa9e62c4e8810568c8b4a4b",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha"
+ },
+ "net_indiv.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y055/M/S22CB/VA",
+  "rows": 273,
+  "item": "개인(순매수)",
+  "unit": "백만원",
+  "agency": "한국은행 ECOS",
+  "period": "2004-01~2026-09",
+  "sha256": "5e3065ce98f42b4105231befbc00cadffd23baa9d3ed3eaba0e472e882541da4",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha"
+ },
+ "net_foreign.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 901Y055/M/S22CC/VA",
+  "rows": 273,
+  "item": "외국인(순매수) 3)",
+  "unit": "백만원",
+  "agency": "한국은행 ECOS",
+  "period": "2004-01~2026-09",
+  "sha256": "f7c4b816657fb49f1af7a3c7e8d4d9f6f42c121103fca86964abf5d695450699",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha"
+ },
+ "semi_export.csv": {
+  "retrieved": "2026-11-02",
+  "source": "ECOS 403Y001/M/30911AA",
+  "rows": 273,
+  "item": "반도체",
+  "unit": "2020=100"
+ },
+ "krx_annual_results_2016_2024.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/krx/krx_annual_results_2016_2024.csv",
+  "sha256": "8ebfe643184bda81c40b3a5fa346ca07ed93930a93812a192873ae2ef0e3c1dc",
+  "copied": "2026-11-03",
+  "checked": "2026-11-25"
+ },
+ "two_mcap.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/two_mcap/two_mcap.csv",
+  "sha256": "7e0b389776b37b68dae75a72a0433f355f5f40b7dfcca951dd3fc134b3f02e0f",
+  "copied": "2026-11-03",
+  "checked": "2026-11-25"
+ },
+ "증시자금추이.xlsx": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/freesis/증시자금추이.xlsx",
+  "sha256": "ddb4235dbc831f83f73640d4d4d32e32c6df803ad1f9e0c1cf6745be6554b05f",
+  "copied": "2026-11-02",
+  "checked": "2026-11-25",
+  "agency": "금융투자협회 FreeSIS",
+  "table": "증시자금추이",
+  "column_used": "투자자예탁금(장내파생상품 거래예수금 제외)",
+  "period": "2004-01-02~2026-10-29",
+  "unit": "[단위",
+  "queried": "2026-11-01",
+  "queried_from": "kospi_nb/notebook_src.py:74~75(「학생이 엑셀로 내려받음」)"
+ },
+ "신용공여잔고추이.xlsx": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/freesis/신용공여잔고추이.xlsx",
+  "sha256": "45337a727e4ca5550f642c85787219c3ce3bd024178721e44c7ecada76ad6d93",
+  "copied": "2026-11-02",
+  "checked": "2026-11-25",
+  "agency": "금융투자협회 FreeSIS",
+  "table": "신용공여잔고추이",
+  "column_used": "신용거래융자 유가증권",
+  "period": "2004-01-02~2026-10-30",
+  "unit": "[단위",
+  "queried": "2026-11-02",
+  "queried_from": "kospi_nb/notebook_src.py:74~75(「학생이 엑셀로 내려받음」)"
+ },
+ "box_12mf.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Knowledge/research-style/corpus-주식전략/txt 외(원경로는 CSV 열)",
+  "sha256": "8936ada000eefc6797f24f558254567d44e6899c06e0bc5ed682d5b3660cb93f",
+  "copied": "2026-11-03",
+  "checked": "2026-11-25"
+ },
+ "supp_cfs_quarters.csv": {
+  "retrieved": "2026-11-03",
+  "source": "OpenDART fnlttSinglAcntAll (fs_div=CFS)",
+  "rows": 87,
+  "sha256": "c7fc66f21c9d2ada478c823462f0eebca4fc65f60c4db22f73b26d6d173b69a4",
+  "targets": {
+   "file": "data/raw/dart/supp_targets.csv",
+   "rows": 606,
+   "sha256": "8d05a75abe3187abc4ab2b63295a2712d8e5eed0c5d1228f8f5c1b1f8b793aab",
+   "rule": "supp_targets.py",
+   "rule_sha256": "1cd1f98b42e1a9dfbd859b1e54b7b5168ad4540221be8382b9cb664add46ae64"
+  },
+  "raw_responses": {
+   "file": "data/raw/dart/supp_raw.jsonl.gz",
+   "sha256": "a8f47234bf2cdcd3ef023aaafc3636deb71171c6f18e984bd24a65ec7efc2b61"
+  },
+  "review": {
+   "file": "data/raw/dart/supp_review.csv",
+   "rows": 0,
+   "sha256": "beca14986d4b80538af5a242a45b75582ae4273fcfafedabe3ba43d17726e2be"
+  },
+  "script_sha256": "7954d90b34e8c57e6735626f1de36330b1b2924ef0f591e0bc0972aa5c39db5f",
+  "status": {
+   "013": 491,
+   "000:name": 81,
+   "000:none": 28,
+   "000:owners+nci": 6
+  }
+ },
+ "st_20240930.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/st_20240930.csv",
+  "sha256": "d9e08c26593d7ad4053625d2bbc42acf0275fe0f66f0a6f539b56bbeeed1ce46",
+  "copied": "2026-11-07",
+  "checked": "2026-11-25"
+ },
+ "st_20241230.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/st_20241230.csv",
+  "sha256": "0e7f8cd1f47e39b93d96d108528ae4c2c91b2026a33f8db9a6cac93f67baf2dd",
+  "copied": "2026-11-07",
+  "checked": "2026-11-25"
+ },
+ "st_20250331.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/st_20250331.csv",
+  "sha256": "13db858a7db5f3e36b9ccb9e28a22736dad640f463427bc77093f8fd37cb46c2",
+  "copied": "2026-11-07",
+  "checked": "2026-11-25"
+ },
+ "st_20250630.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/st_20250630.csv",
+  "sha256": "b320f25d463de0f5c68397cd19d87e8fdac16e6c8a21444c643a6dc6040bda3a",
+  "copied": "2026-11-07",
+  "checked": "2026-11-25"
+ },
+ "st_20250930.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/st_20250930.csv",
+  "sha256": "e6e8cdfa7ba6f6a87e0f4df78ba2a94dcaa74738fd4911b1382e6ac945da8b29",
+  "copied": "2026-11-07",
+  "checked": "2026-11-25"
+ },
+ "st_20251230.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/st_20251230.csv",
+  "sha256": "1052fc22f8172a01a7b10722ac71b75a40d0844e9f5614f696535c3d63fafce0",
+  "copied": "2026-11-07",
+  "checked": "2026-11-25"
+ },
+ "st_20260331.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/st_20260331.csv",
+  "sha256": "06600504130841dc5570a707b1011f5116370e09210564d362635e5d934e4e88",
+  "copied": "2026-11-07",
+  "checked": "2026-11-25"
+ },
+ "st_20260630.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/st_20260630.csv",
+  "sha256": "9f01d6add412e90d970f7036fbfea9a5e9042e54192aad3ee54102c777a4a9b2",
+  "copied": "2026-11-07",
+  "checked": "2026-11-25"
+ },
+ "x_20261030.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/x_20261030.csv",
+  "sha256": "80f0aecdf5529b6fd24de2dd90aff984d1f4b43c39c6f9d87338a5251b83f853",
+  "copied": "2026-11-07",
+  "checked": "2026-11-25"
+ },
+ "kind_kospi_delisted.html": {
+  "retrieved": "2026-11-08",
+  "source": "KIND 상장폐지현황 유가증권 2015-01-01~2026-11-08",
+  "rows": 133,
+  "sha256": "c28ae86ead6cb29609d061a948e2698c14aa80776b73cce1f6a65a4c6a4e8efa",
+  "script": "fetch_delisted.py"
+ },
+ "kind_delisted_overview.jsonl.gz": {
+  "retrieved": "2026-11-08",
+  "source": "KIND 회사개요(searchCompanySummaryOvrvwDetail)",
+  "rows": 133,
+  "sha256": "fecb34202f3e1b2aaa04fbcffbfdb0f8aa85c16fb1142fd6dc27a760ee4fb5bf",
+  "script": "fetch_delisted.py"
+ },
+ "kind_delisted.csv": {
+  "retrieved": "2026-11-08",
+  "source": "위 회사개요에서 뽑음",
+  "rows": 133,
+  "no_corp_code": [],
+  "sha256": "be6398b925244d322a449251cbf7db95b4dd28c51176211e86e2e76a2ea06d30",
+  "script": "fetch_delisted.py"
+ },
+ "multi_acnt_delisted_raw.csv": {
+  "retrieved": "2026-11-08",
+  "source": "OpenDART fnlttMultiAcnt",
+  "firms": 133,
+  "rows": 13868,
+  "sha256": "68f204a0a49f1337a42b470335c65c88671157eaf92657a674227fdeb75cca70",
+  "script": "fetch_delisted.py"
+ },
+ "dup_check_ord.csv": {
+  "retrieved": "2026-11-08",
+  "source": "OpenDART fnlttMultiAcnt 2024 11014, 과제② 회사 100곳",
+  "rows": 382,
+  "raw_ni_rows_same_firms": 382,
+  "sha256": "b4937a5a57a1f11fcc1a06b892e10019540686cc96a2497bc7a615fc017ea81c",
+  "script": "fetch_delisted.py"
+ },
+ "del_supp_cfs_quarters.csv": {
+  "retrieved": "2026-11-08",
+  "source": "OpenDART fnlttSinglAcntAll (fs_div=CFS)",
+  "rows": 5,
+  "sha256": "426a6ee5c8a44b2916544517aceecd1f86fe6884cd8fa16afdb7b148298f5571",
+  "targets": {
+   "file": "data/raw/dart/del_supp_targets.csv",
+   "rows": 38,
+   "sha256": "944cadb883945a8a7f427c6d1d1625aa9131390aa4e1a816d68f7750cf31f5cf",
+   "rule": "supp_targets_delisted.py",
+   "rule_sha256": "80a119ec110e156dafe2e2af182e983dbaabad0670704937314661ed21caacfc"
+  },
+  "raw_responses": {
+   "file": "data/raw/dart/del_supp_raw.jsonl.gz",
+   "sha256": "71ff4428df2cf8be52dca6573aa3f4c31e754a45211ca670052f132ed63e78fd"
+  },
+  "review": {
+   "file": "data/raw/dart/del_supp_review.csv",
+   "rows": 1,
+   "sha256": "a695dc79c45d2eb4376769a669392b63490d54709342ec15001b86c5ef23beed"
+  },
+  "script_sha256": "71b7dc2855e0990a518672446c877e74c7e5e94d3e0a8d4c07a456983dc2e162",
+  "status": {
+   "013": 30,
+   "000:loose_review": 1,
+   "000:owners+nci": 1,
+   "000:name": 4,
+   "000:none": 2
+  }
+ },
+ "multi_acnt_2026q3_raw.csv": {
+  "retrieved": "2026-11-17",
+  "source": "OpenDART fnlttMultiAcnt 2026 11014",
+  "firms_queried": 829,
+  "rows": 5992,
+  "sha256": "686443c0ad75ed072bf71a1f27b968c4a26c735679b1c91487263f3b09ff7943"
+ },
+ "q3_supp_cfs_quarters.csv": {
+  "retrieved": "2026-11-17",
+  "source": "OpenDART fnlttSinglAcntAll (fs_div=CFS)",
+  "rows": 2,
+  "sha256": "36451c00498caef7ef1574e6c8e2222a5b58092cd2b9f9a6b66f5c56d1d9240b",
+  "targets": {
+   "file": "data/raw/dart/q3_supp_targets.csv",
+   "rows": 26,
+   "sha256": "833aae6d87e89d555becef43c1d042fb44c2db998db16b8a33f03cff36d7c2a6",
+   "rule": "supp_targets_q3.py",
+   "rule_sha256": "50f360efcac8660c88619205f4bdeea37ac6507c1948d8bb0552be5f3cc38a5e"
+  },
+  "raw_responses": {
+   "file": "data/raw/dart/q3_supp_raw.jsonl.gz",
+   "sha256": "3b7a6e9acd50ed27b48c65926e4e8614201c6b13457bcb5f0c30579fd4694864"
+  },
+  "review": {
+   "file": "data/raw/dart/q3_supp_review.csv",
+   "rows": 0,
+   "sha256": "beca14986d4b80538af5a242a45b75582ae4273fcfafedabe3ba43d17726e2be"
+  },
+  "script_sha256": "65b5826050b8c017c2942a55f683562d487ff235f9dc180f8ea411ba73798c44",
+  "status": {
+   "000:name": 2,
+   "013": 23,
+   "000:none": 1
+  }
+ },
+ "st_20260930.csv": {
+  "retrieved": "2026-11-18",
+  "source": "Inputs/fsc/st_20260930.csv",
+  "sha256": "6d4150c2e1abdf383ec4afdc72ba3119cb6431ae6d6d7c3fe263e194ac61816c",
+  "copied": "2026-11-17",
+  "checked": "2026-11-25"
+ },
+ "holdco/doc_034730_20260318001157.zip": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "b57eed73ab7d55c3aeda1125b5113490e6a3c305b73904b9429db042a2897389",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/doc_034730_20261116001074.zip": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "8051c052d81bcfcb763a2902081a7d9db19e025bb09549c7ee8ba0292ce0c6ad",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/doc_402340_20250319001044.zip": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "c47cf4304b286b873e497845ded557f868e7639735271a6097e1036e65855f0a",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/doc_402340_20260317000830.zip": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "f91b2373d409056fc328adc20091db081f6f148ed7f99469d46b9c988c984fac",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/doc_402340_20261116001068.zip": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "e0f816d6ddc40e1fe02b65795a55439d123c8936c1e84c4b47ed001bffa168a8",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/fetch_log.txt": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "8d42c756b787497246bc1debca2c8a98359f762781b516a53312fce1f0c2a2bf",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/fetch_log2.txt": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "7bbf75060c9c5d5f2184071ee2a090eee614acd5fe8ee64c091500a20fc5a869",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/hyslr_000660_2025_11011.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "5fc952da891c378d77b226033f126d022fde865e2566f4a31ce1849a2d086943",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/hyslr_000660_2026_11012.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "98a9886623c580e89b26e8fe25719acba010897ea1d82ef4ddbb6dc6decbd216",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/hyslr_000660_2026_11014.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "4fad74485256857ae77b498f2676b507ae77c64f9875ed541699951fe173d57b",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/hyslr_034730_2025_11011.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "c1c33daef66727580d1c49a00cef248846104f48bfd1cfff0dd93dac6872a66c",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/hyslr_034730_2026_11012.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "d69cc2153fa9e1d2251345798d2d8d65c67c179cf3051b6ff60fc58feec7de88",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/hyslr_034730_2026_11014.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "6be2008a1e3bd9693244a49d35b912c5375da2394b5beb5978057f1b10b97134",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/hyslr_402340_2025_11011.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "de758d674b39287064dffc155394fb4292dba606e96a82f52d388cf02deeeec4",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/hyslr_402340_2026_11012.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "61a3d3dbd74987855e25eaa85cbcff5dfc84594a45a749a7fbe76b6bea4cf7fb",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/hyslr_402340_2026_11014.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "70a60f63f2d2310dcfc071d2a206762eb9f13fa85316bf727207266696a0451e",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/list_000660.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "4852c9d628eac8c7f355db084866fed30cda21f01716ec004ccc96397b86ce3a",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/list_034730.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "17a5f624cb634cc247e28b14f0b78803596fed5e1b4ad4e27db39e1c0eee99cb",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/list_402340.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "8dbd266774e789ab9d210511408d1c9f53a6e5b5a6ed0217b3671c5a5067c61f",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/otrcpr_000660_2025_11011.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "92978be2621d050c8d6f283d15bb89d10051d3ef50e69c9d31fb5d43299db167",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/otrcpr_000660_2026_11012.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "20aab591fec35318a229e336b2349a76bb030d0c01fa4f221aede84fce3da40c",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/otrcpr_000660_2026_11014.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "c30cf3ce7689f7073f75042b63619aeda7bf9b1acb1db1e3f33a170682fad447",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/otrcpr_034730_2025_11011.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "f8edc74dff94df6b808958716de0b3f42a614357cd751c5260c6baa57ab32d96",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/otrcpr_034730_2026_11012.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "f04a3299918b73d2fbf1c208cb7d86ebcc7681ec6f5c1554c38ea13af936dbfd",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/otrcpr_034730_2026_11014.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "0ba418c119f6f59986e3d0887b13a601127de9945a57ad4ac6e30531abe67015",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/otrcpr_402340_2025_11011.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "48218b84920c5a37f86dc9aa4afb8f175bca96aa72698ad197524314d4c038ec",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/otrcpr_402340_2026_11012.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "a6c2fdd1e90fe7e655c46f257fa377989216809e8caf5d86eceec0e124489c8c",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "holdco/otrcpr_402340_2026_11014.json": {
+  "retrieved": "2026-11-18",
+  "source": "OpenDART(SK하이닉스·SK스퀘어·SK㈜ 정기보고서·최대주주 현황)",
+  "sha256": "5902f44088c44b13bfae276d58052a24758406f97afa9c17d856666ce34f86fa",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "meta/ecos_901Y014_주석_20261118.txt": {
+  "retrieved": "2026-11-18",
+  "source": "ECOS 통계표 901Y014 화면 주석",
+  "sha256": "55e9a635c2cae13b78fab74f80d9e9437ddcc719b20d7817c8aa160e8b6ef316",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "meta/ecos_901Y014_주석_화면_20261118.png": {
+  "retrieved": "2026-11-18",
+  "source": "ECOS 통계표 901Y014 화면 주석",
+  "sha256": "01a1483cbb4a0d72fa027d223516cc9ff6d1870c2c323b6a5af3267d9e16be83",
+  "copied": "2026-11-18",
+  "checked": "2026-11-25"
+ },
+ "data_4636_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2005-01-03~2006-12-28",
+  "rows": 496,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "4a32c3af76db2eb7cbbcca52d114810c97099f3adf2b57102d537cce714c2ac5",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_4636_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_4707_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2007-01-02~2008-12-30",
+  "rows": 494,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "c885790b8d79365a640cde03148e318736b69a160133d1a5a55f2e498d4c116f",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_4707_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_4732_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2009-01-02~2010-12-30",
+  "rows": 504,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "d811aa3893db591d1353bfb7e4745e41bc4f3722bbfd8eee29c76627af9d04af",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_4732_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_4751_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2011-01-03~2012-12-28",
+  "rows": 496,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "f9f09708fed89eae1071d46ee64289e01630351b021780912c2185ac66223c58",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_4751_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_4815_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2013-01-02~2014-12-30",
+  "rows": 492,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "f97a96c95c30e99c9bf420f26dea1f25d366ea15a16edce6fa0f4bee11ba12e0",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_4815_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_4840_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2015-01-02~2016-12-29",
+  "rows": 494,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "f69cb671cc7fdeb5c9370b0783c7e85e1cf0a266b6e591acbb32233000035e5e",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_4840_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_4901_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2017-01-02~2018-12-28",
+  "rows": 487,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "fddfe2eb630e08f610bfe9c25e0997fb5d15097b880bc56a7ccf4a94d7039b86",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_4901_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_4919_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2019-01-02~2020-12-30",
+  "rows": 494,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "6ded9e507d5b5148baedd6bccd5149927d0bd6af0eb0969aaeb7791515eb5267",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_4919_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_4948_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2021-01-04~2022-12-29",
+  "rows": 494,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "48646af6c7be183dd8ea1c01db6334b7643d3dfb84228e82fc0bdba359b86d80",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_4948_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_5125_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2025-01-02~2026-12-02",
+  "rows": 467,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [
+   "2026-12-02"
+  ],
+  "sha256": "e24e8f84440efbe71b30ca97fe764fae2854bf8194af540e0f8765571506fd2a",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_5125_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "data_5411_20261202.csv": {
+  "retrieved": "2026-12-02",
+  "agency": "한국거래소 정보데이터시스템",
+  "source": "[11007] 개별지수 코스피 — PER·PBR·배당수익률(일별)",
+  "item": "일자,종가,대비,등락률,PER,PBR,배당수익률",
+  "period": "2023-01-02~2024-12-30",
+  "rows": 489,
+  "unit": "종가 포인트, PER·PBR 배, 배당수익률 %",
+  "encoding": "cp949",
+  "zero_rows": [],
+  "sha256": "c7803918be9b1c9d51f7724c82083779692ddb8800afea180af0f4fbce7e89e1",
+  "origin": "Inputs/krx/pbr-일별-20261202/data_5411_20261202.csv",
+  "copied": "2026-12-03",
+  "note": "작성자가 2년씩 11번 나눠 받음(정한것 「가진 것」). 원본 그대로 — 0 값 줄은 읽을 때 뺀다"
+ },
+ "gdp_nominal_q.csv": {
+  "retrieved": "2026-11-28",
+  "agency": "한국은행 ECOS",
+  "source": "ECOS 200Y109/Q/10601",
+  "item": "2.1.2.2.3. 국내총생산에 대한 지출(원계열, 명목, 분기 및 연간) — 국내총생산에 대한 지출",
+  "period": "1960Q1~2026Q2",
+  "rows": 266,
+  "unit": "십억원",
+  "sha256": "a5871af052f805ae2940f3c4780625c5d43458a54d11a52571f025b9ccfe6470",
+  "origin": "Inputs/참고/새틀-찾기-2차/d2-ecos-200Y109-10601-nominal-gdp-nsa-quarterly.csv",
+  "origin_log": "Inputs/참고/새틀-찾기-2차/d2-SOURCES.txt:1,11",
+  "copied": "2026-12-03",
+  "note": "다시 받지 않고 11-28 파일을 조회일 그대로 씀 — 정한것 「정한 것」 창구 79(「ㅇㅇ 받아둔 파일 그대로 쓰자」)"
+ },
+ "kind_kospi.html": {
+  "source": "KIND 상장법인목록(유가증권) — v15 notebook_src.py fetch_kind가 받은 파일(197행 KIND_F)",
+  "file_mtime": "2026-11-02",
+  "sha256": "4efba2ab8ba12d58a048884fb020672a23c011c85554c70fc7e9512d4d2016f9",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha",
+  "sha_added_by": "일 「노트북 처음부터 실행」(새 노트북이 읽는 파일, 정한것 「이렇게 가정함」)"
+ },
+ "multi_acnt_raw.csv": {
+  "source": "OpenDART fnlttMultiAcnt — v15 notebook_src.py fetch_dart가 받은 파일(198행 DART_F)",
+  "file_mtime": "2026-11-02",
+  "sha256": "ece95f790ae12f3dd8e87565653474c47a5a784f0bc3d3e5340558d2a1eaf5ae",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha",
+  "sha_added_by": "일 「노트북 처음부터 실행」(새 노트북이 읽는 파일, 정한것 「이렇게 가정함」)"
+ },
+ "idx_kospi.csv": {
+  "source": "fsc/ 폴더(같은 폴더 SHA256.txt에 앞 12자리 7f1b1f0cb330로 적힘)",
+  "file_mtime": "2026-11-07",
+  "sha256": "7f1b1f0cb33011e62aac824af52752583ba596ec9502fb4520e4314dddee4865",
+  "sha_recorded": "2026-12-03",
+  "sha_note": "받은 날(retrieved)이 아니라 sha_recorded 날 디스크 파일의 sha",
+  "sha_added_by": "일 「노트북 처음부터 실행」(새 노트북이 읽는 파일, 정한것 「이렇게 가정함」)"
+ }
+}

@@ -1,0 +1,8 @@
+data/raw/krx/
+data/raw/kind/
+data/raw/dart/
+data/raw/freesis/
+out/peaks-ref/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
